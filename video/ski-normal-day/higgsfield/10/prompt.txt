@@ -1,0 +1,11 @@
+# Plan 10, Higgsfield Happy Wan, mode Frames, 720p, length 4 s. Start frame: higgsfield/10/1_first_frame.png. END frame: higgsfield/10/2_end_frame_snow.png (pure white snow). In the edit 3.2 s; the white end leads into plan 11.
+
+One single continuous shot from start to end, no cuts. Static camera lying on the snow at the side edge of the piste, very low; it does not move, pan or zoom. Fast real-time speed, NOT slow motion: an expert skier at high speed, about 50 km/h, then a violent braking stop right in front of the lens.
+OBJECT RULES: exactly one skier (brick-red jacket, dark beanie, orange goggles over his eyes, black pants), exactly two red skis that stay parallel and keep their full length, exactly two black poles; no morphing. Nobody else.
+Every movement:
+- 0 to 1.6 s: from the far edge of the piste he skis fast diagonally down across the piste straight towards the camera, in a low tuck with knees bent; he grows quickly bigger as he comes closer; a thin line of snow dust flies behind his skis.
+- 1.6 to 2.2 s: about two metres in front of the lens he makes a sharp hockey-stop: his hips and both skis swing sideways all at once so the skis end up side by side across his path, parallel to the camera, both on their uphill edges; he leans back against the stop, his poles out to the sides; the edges scrape hard into the snow.
+- 2.2 to 3.0 s: a huge wall of powder snow sprays off his ski edges straight towards the camera, rising and spreading, hitting the lens; the frame fills with flying snow.
+- 3.0 to 4.0 s: the snow covers the whole frame; everything becomes bright white flying snow, ending in the pure white end frame.
+The opposite edge of the piste with the orange poles, the fir trees, the mountains and the sky stay still until the snow covers them. The white daylight stays the same.
+Keep the exact look, colors and softness of the first frame.

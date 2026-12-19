@@ -1,0 +1,14 @@
+# Plan 6, Higgsfield Happy Wan, mode Frames, 720p, 5 s. Start frame: keyframes_graded/06_ps2.png. No end frame. In the edit ~1.9 s.
+
+One single continuous shot from start to end, no cuts, no change of camera angle, no zoom, no change of colors or light. Static camera, it does not move. Real-time speed, not slow motion.
+Every movement:
+- 0 to 1.6 s: the off-white SUV in the foreground rolls slowly forward to the right at walking speed, arriving at the snowy parking lot: its front wheel turns forward, the tyre presses fresh tracks into the snow, the hood moves a little to the right in the frame.
+- 1.6 to 2.2 s: the car brakes gently and stops; its nose dips slightly on the suspension and rocks back once; the wheel stops turning.
+- 2.2 to 5 s: the car stands still with the engine running: a thin wisp of white exhaust vapour drifts up behind it, the body trembles very slightly.
+During the whole shot, in the background:
+- the chairs of the chairlift move slowly and steadily along the cable, up the slope on one side and down on the other; the cable runs over the towers;
+- the tiny skiers on the piste on the right glide down in gentle turns;
+- the grey smoke from the chimney of the log cafe rises slowly and drifts to the side.
+Exactly one car; it keeps its off-white color, shape, size and the red skis on its roof, which move only with the car. Nothing else moves: the huts, the lift stations, the fir trees, the rocks, the orange poles, the mountains, the tyre tracks already in the snow.
+The bright white daylight, the blue sky and the colors stay the same.
+Keep the exact look, colors and softness of the first frame.

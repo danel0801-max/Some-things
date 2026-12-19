@@ -1,0 +1,13 @@
+# Plan 12 v2, Higgsfield Happy Wan, mode Frames, 720p, 5 s. Start frame: keyframes_graded/12_ps2.png. No end frame.
+# Kling v1 rejected: a second, big deer-like animal climbed onto the ridge near the camera.
+
+The video starts exactly from the first frame, with the same framing. One single continuous shot from start to end, no cuts, no zoom, no change of colors or light. Static camera over his shoulder; it does not move. Calm real-time speed, not slow motion.
+ANIMAL RULES: there is exactly ONE animal in the whole video: the one tiny brown moose that is already standing in the snowy clearing far down in the valley. It stays exactly there, far away and tiny, much smaller than the fir trees around it, for the whole video. No animal ever appears on the ridge, near the camera or anywhere else; nothing climbs up the slope; nothing new comes into the frame.
+OBJECT RULES: exactly one man on the left, seen over his shoulder (dark beanie with teal band and orange goggles on it, fair skin, dark hair, brick-red jacket, backpack strap); his face and clothes stay the same, no morphing.
+Every movement:
+- 0 to 1.5 s: he stands still on the ridge, looking out over the valley; he breathes calmly, his shoulders rise and fall slightly; a thin veil of fine snow drifts off the crest of the ridge at the bottom right in the wind.
+- 1.5 to 3.0 s: he turns his head a little further to the right, looking down into the valley, his eyes narrowing slightly against the light.
+- 3.0 to 5.0 s: a faint calm smile appears on his face; he keeps looking at the valley.
+- Far down in the clearing the tiny moose only slowly lifts its head, staying in its place.
+The fir forest, the frozen stream, the rocky spur, the peaks and the sky stay completely still. The white daylight and the colors stay the same.
+Keep the exact look, colors and softness of the first frame.

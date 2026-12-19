@@ -1,0 +1,5 @@
+# Edit on result_v2.webp again (NOT on fix1_*). Select the same three faces, no Add.
+# Lesson from fix1: Midjourney draws whatever is named, even after "no"/"not" (blush got stronger, "narrower eyes" changed the face type).
+# So the text names only what we want.
+
+Redraw only the selected areas and keep everything else unchanged. The selected areas are the face of the same man in three panels: the front view, the side profile and the large close-up on the right. A European man in his mid-twenties with a lean adult face: a longer oval face, a defined square jaw and chin, visible cheekbones, a straight nose, normal almond-shaped brown eyes, dark straight eyebrows, clean shaven. Even fair skin with a pale peach tone, the same color on the cheeks as on the forehead and chin, matte. Calm neutral expression. The hair, beanie, goggles and collar stay exactly as they are. The same face in all three panels, painted in the same PlayStation 2 game style as the rest of the image: smooth painted shading, simple painted features.

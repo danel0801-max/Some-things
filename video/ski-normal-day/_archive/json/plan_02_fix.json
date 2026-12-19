@@ -1,0 +1,27 @@
+{
+  "reference_images": {
+    "image_1": "THE FRAME TO EDIT. Keep its camera angle, framing, the underside of the bed at the top, the log wall, the stove with the fire, the stovepipe, the boots, the gloves on the string and the positions of both feet.",
+    "image_2": "ORIGINAL GAME FRAME we copy: take only its mood and rendering: the deep dark shadow under the bed in the foreground, the strong contrast between warm sun stripes and dark floor, and HOW the feet are made: simple low-poly shapes with one soft painted texture. Do NOT take the spider, the bare feet, the tropical room or the caption text.",
+    "image_3": "CHARACTER SHEET: take only the brick-red ski jacket with the light grey chevron stripes and the dark charcoal beanie with the teal band, to hang them on the wall."
+  },
+  "task": "Make the frame richer and more like a real 2004 console game, without changing its composition.",
+  "edit_instructions": [
+    "SOCKS: redraw both socks as low-poly game meshes: the outline of the heel, the toe and the ankle is made of a few visible straight segments, the shading inside is smooth, and the knit is one low-resolution, slightly blurry painted texture with a simple white band; no individual knit loops, no realistic fabric.",
+    "PANTS: the navy sleep pants keep a low-poly silhouette but have smooth shading and one soft painted fabric texture; remove the visible flat triangles on them.",
+    "FLOOR: the planks get a lower-resolution, slightly blurry repeating wood texture, like image 2; the foreground under the bed is in deep warm-brown shadow, and the sun stripes are brighter and more contrasting, coming from the same direction as now.",
+    "RUG: a simple woven wool rug with a red and grey pattern lies on the floor under the feet, partly in the light stripes; the feet stand on it.",
+    "BY THE STOVE: a woven basket of split firewood logs and a small stack of logs on the floor to the left of the stove, and a black iron poker leaning against the stove.",
+    "ON THE WALL: a simple wooden coat hook to the left of the stove with the hero's brick-red ski jacket from image 3 hanging on it (the grey chevron stripes visible) and his dark beanie with the teal band on the next hook; a small wooden shelf with an old oil lamp and a plain tin mug.",
+    "FOREGROUND UNDER THE BED: the edge of a dark grey ski bag lying flat on the floor in the shadow at the lower left, partly cut off by the frame edge.",
+    "Keep everything simple and blocky like a 2004 console game: few large shapes, low-resolution blurry textures, no small realistic details."
+  ],
+  "logic": [
+    "Exactly two feet in matching grey socks, one pair of ski boots, one pair of gloves, one jacket, one beanie.",
+    "The boots and the firewood stand at least half a meter from the stove, nothing touches it.",
+    "All shadows fall the same way as the sun stripes; the fire adds a little warm light on the floor right in front of the stove.",
+    "Round objects (stovepipe, logs, lamp, mug, poker) are low-poly prisms with 6 to 8 sides.",
+    "No readable text anywhere, no logos."
+  ],
+  "style": "early 2000s PlayStation 2 game cutscene screenshot, low-poly models with smooth shading, low-resolution blurry painted textures, baked warm lighting with soft bloom, vertical 9:16",
+  "negative_prompt": "photorealistic, realistic knit fabric, high-resolution textures, visible flat triangles on clothes, sharp 4K wood texture, empty room, bokeh, text, letters, logos, watermark, extra feet, extra boots"
+}

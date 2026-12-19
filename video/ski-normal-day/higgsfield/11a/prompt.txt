@@ -1,0 +1,12 @@
+# Plan 11a, Higgsfield Happy Wan, mode Frames, 720p, 5 s. Start frame: keyframes_graded/11a_ps2.png. No end frame. In the edit 2.0 s.
+
+The video starts exactly from the first frame. One single continuous shot from start to end, no cuts, no zoom, no change of colors or light. A chase camera follows the skier from behind at exactly the same distance and height, gliding down the gentle forest trail with him, so he stays in the middle of the frame in full height at the same size. Calm real-time speed: relaxed cruising at about 15 km/h, smooth and easy, not slow motion.
+OBJECT RULES: exactly one skier (brick-red jacket with grey chevrons, dark grey backpack, dark beanie, black pants), exactly two red skis that stay parallel and keep their full length, exactly two black poles; no morphing. Nobody else.
+Every movement:
+- 0 to 1.5 s: he glides straight down the trail, standing almost upright, legs nearly straight, arms straight down and a little out to the sides, the poles held loosely with their tips trailing just above the snow.
+- 1.5 to 3.0 s: a slow, wide, lazy turn to the left: both skis tip gently onto their edges and curve to the left together, his body leans only slightly, arms stay relaxed.
+- 3.0 to 4.5 s: an equally slow, wide turn to the right.
+- 4.5 to 5.0 s: he glides straight again.
+While the camera glides forward: the trail with its soft corduroy lines streams slowly towards the bottom of the frame; the tall fir trees on both sides slide past and backwards; the soft shadows of the trunks pass over him and the snow; the strip of blue sky between the tree tops stays.
+The white daylight and the colors stay the same.
+Keep the exact look, colors and softness of the first frame.

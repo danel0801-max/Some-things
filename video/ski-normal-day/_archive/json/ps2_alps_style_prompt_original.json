@@ -1,0 +1,105 @@
+{
+  "style_name": "PS2-era luxury Alps — 'how switzerland must feel like'",
+  "usage": "Keep every block except 'scene' unchanged for every image. Change only 'scene'. Paste the whole JSON into the generator, or join 'prompt_template' + 'scene' into one line.",
+
+  "scene": {
+    "subject": "[WHO: e.g. group of four friends in ski jackets]",
+    "action": "[WHAT THEY DO: e.g. eating cheese fondue and drinking red wine]",
+    "location": "[WHERE: e.g. wooden chalet terrace with stone fireplace, Swiss village in the valley below]",
+    "time_of_day": "[golden_hour | blue_hour_dusk | bright_alpine_day — pick one from 'lighting_presets']"
+  },
+
+  "prompt_template": "Early 2000s PlayStation 2 video game screenshot, in-game 3D render, low-poly characters with blocky simplified faces and low-resolution blurry textures, GTA San Andreas and SSX Tricky era character models, extremely detailed painterly matte-painting skybox of the Swiss Alps behind them, warm cinematic lighting with baked soft shadows and gentle bloom, saturated nostalgic colors, third-person game camera, vertical 9:16 frame",
+
+  "medium": {
+    "type": "in-game screenshot of a 3D video game",
+    "era": "2002–2006, Sony PlayStation 2 / early Xbox generation",
+    "references": ["GTA San Andreas", "GTA Vice City", "SSX Tricky / SSX 3", "Amped snowboarding", "Hitman: Blood Money"],
+    "feel": "nostalgic, cozy, aspirational luxury lifestyle seen through old console graphics",
+    "not": "not a photo, not modern AAA graphics, not stylized cartoon, not anime, not pixel art"
+  },
+
+  "characters": {
+    "geometry": "low polygon count, angular shoulders and elbows, boxy hands with fused fingers, visible straight edges on silhouettes",
+    "faces": "simple flat-textured faces, minimal features, no facial expression, eyes and mouth painted on texture, slightly doll-like",
+    "hair": "solid helmet-like hair mesh with painted strands, no individual hair strands",
+    "clothing": "single low-res texture per garment, folds and seams painted on rather than modeled, matte fabric, no fabric simulation",
+    "clothing_palette": "bright 2000s ski gear — red, yellow, royal blue jackets with contrasting stripes; dark nordic sweaters for evening scenes; waiters in white shirt and black vest",
+    "accessories": "sunglasses, beanies, ski helmets, beer bottles, wine glasses — all simple low-poly props",
+    "pose": "stiff, slightly wooden, animation-frame poses; people sit upright, gestures are generic",
+    "scale": "characters occupy foreground or mid-ground, rarely fill the frame",
+    "skin": "smooth flat shading, no pores, no subsurface scattering, slightly orange-tan tone"
+  },
+
+  "props_and_architecture": {
+    "geometry": "simple boxy meshes, beveled only where needed, chunky wooden benches and tables",
+    "textures": "256–512 px tiled textures: wood planks, stone bricks, snow, paving — tiling repetition slightly visible",
+    "materials": "mostly matte; glass and water use fake environment-map reflections; metal is flat grey with a cheap specular highlight",
+    "typical_objects": "wooden alpine chalets with balconies, stone chimneys and fireplaces, ski racks with colorful skis and snowboards, cable car gondolas, white motor yacht, private business jet, red snowmobile, orange paraglider, church spires, grand belle-époque hotels"
+  },
+
+  "environment": {
+    "background": "highly detailed, almost photographic matte-painting skybox of snowy Alpine peaks (Matterhorn-like pyramid peaks, jagged ridges), far more detailed than the characters — this contrast is the key of the style",
+    "midground": "valley with a small Swiss town, lake or frozen lake, pine forests drawn as simple cone-shaped trees or billboard sprites",
+    "terrain": "smooth snow slopes with soft painted shading, ski tracks as texture decals, sparse tiny skier figures in the distance",
+    "water": "flat turquoise lake surface with a simple reflection map and soft specular highlights, no realistic waves",
+    "atmosphere": "light aerial haze on distant mountains, depth fades to blue-violet"
+  },
+
+  "lighting": {
+    "model": "baked/pre-computed lighting with soft, slightly blurry shadows; no ray tracing; no ambient occlusion detail",
+    "effects": "gentle bloom around the sun and bright snow, warm glow from windows and fireplaces, soft lens glow; no lens dirt",
+    "contrast": "medium, shadows lifted, never crushed to black"
+  },
+
+  "lighting_presets": {
+    "golden_hour": "low sun near the horizon, orange-peach sky, pink alpenglow on snowy peaks, long warm shadows on the snow",
+    "blue_hour_dusk": "deep indigo-violet sky, mountains in cool blue-lavender light, warm orange light from windows and fireplace, village lights twinkling in the valley",
+    "bright_alpine_day": "clear blue sky with a few thin clouds, crisp white snow, warm sunlight hitting the peaks, turquoise water"
+  },
+
+  "color_palette": {
+    "sky_sunset": ["#F09C52", "#D89D6B", "#CFA995"],
+    "sky_dusk": ["#5E5279", "#524254", "#8198C0"],
+    "snow_and_peaks": ["#BCB6BB", "#E8E4EC", "#8A808D"],
+    "wood_and_stone": ["#472B22", "#825A44", "#3E2017"],
+    "forest_and_valley": ["#435349", "#4B6154", "#717665"],
+    "water": "saturated turquoise #2FB3B5 to teal #1F7F86",
+    "accents": "fire orange #A14113, ski-jacket red #C0241E, ski-jacket yellow #E2C02A, royal blue #2E4FB8",
+    "grading": "warm overall, saturated but slightly soft, mild console-era color compression"
+  },
+
+  "camera": {
+    "aspect_ratio": "9:16 vertical",
+    "resolution_feel": "native ~640x480 upscaled to 720x1280 — soft edges, slight aliasing (jaggies) on thin lines, light texture blur",
+    "lens": "wide game FOV around 60–75°, no depth-of-field blur or only very mild",
+    "angles": [
+      "third-person chase camera behind and slightly above the character (skiing, snowmobile, paragliding)",
+      "behind-the-plane chase cam for aircraft",
+      "static establishing shot at eye level for social scenes (terraces, restaurants, yacht deck)"
+    ],
+    "composition": "subject in lower or middle third, mountains filling the top half, horizon fairly high, strong leading lines (runways, ski tracks, snow spray)"
+  },
+
+  "motion_details": {
+    "snow_spray": "simple white particle plume / translucent sprite trail behind skis and snowmobiles",
+    "speed": "no motion blur on characters, slight blur only on spray"
+  },
+
+  "text_overlay": {
+    "enabled": "optional — only on the first frame",
+    "text": "how switzerland must feel like:",
+    "font": "TikTok/Instagram default sans-serif, white, small, centered, thin black outline or shadow",
+    "position": "upper third of the frame"
+  },
+
+  "negative_prompt": "photorealistic, real photo, modern graphics, Unreal Engine 5, high-poly models, detailed skin pores, realistic hair strands, sharp 4K textures, ray tracing, global illumination, heavy depth of field, film grain, anime, cartoon, Pixar style, pixel art, low-quality distorted anatomy, extra fingers, watermark, UI elements, HUD, minimap",
+
+  "consistency_rules": [
+    "Characters must always stay low-poly with blurry textures — never let them become realistic.",
+    "Backgrounds must always be much more detailed than the characters.",
+    "Use only one of the three lighting presets per image.",
+    "Keep the same palette and warm grading across the whole series.",
+    "Always vertical 9:16, always a game-screenshot look, no HUD."
+  ]
+}

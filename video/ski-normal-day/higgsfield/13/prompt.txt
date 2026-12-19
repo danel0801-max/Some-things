@@ -1,0 +1,12 @@
+# Plan 13, Higgsfield Happy Wan, mode Frames, 720p, 5 s. Start frame: keyframes_graded/13_ps2.png. No end frame. In the edit ~2.4 s.
+
+The video starts exactly from the first frame. One single continuous shot from start to end, no cuts, no zoom, no change of colors or light. FIRST-PERSON VIEW from the skier's eyes, like a camera on his helmet: the camera moves fast forward and down the piste together with him. Fast real-time speed, NOT slow motion, about 40 km/h.
+OBJECT RULES: at the bottom of the frame his own two red ski tips and the toes of his grey boots, and in the lower corners his own two black-gloved hands holding the two black poles, with the brick-red sleeves; they stay attached to the bottom and the corners of the frame for the whole shot, keep their shape, size and number (exactly two skis, two hands, two poles) and move only a little, together with the camera. Nobody's face or body appears.
+Every movement:
+- 0 to 1.5 s: he skis straight down: the corduroy snow and the turn tracks stream fast towards the camera and under the skis; the fir trees and orange poles on both sides rush past and grow as they come closer.
+- 1.5 to 2.5 s: a smooth turn to the left: both ski tips swing together to the left, the view and the horizon tilt slightly to the left, his left pole tip touches the snow briefly.
+- 2.5 to 3.5 s: a smooth turn to the right: both ski tips swing together to the right, the horizon tilts slightly to the right.
+- 3.5 to 5.0 s: one more turn to the left, the piste keeps rushing towards the camera.
+The two skiers further down the piste ski calmly and move away; the chairlift on the left and the mountains move only slowly. The ski tips stay parallel and keep their full shape.
+The white daylight and the colors stay the same.
+Keep the exact look, colors and softness of the first frame.

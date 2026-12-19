@@ -1,0 +1,5 @@
+Re-render image 1 as a PlayStation 2 era video game cutscene screenshot. Keep image 1 exactly: the composition, the camera, the man, his face, pose and clothes, the ridge with the snow blowing off it, the valley, every fir tree, the clearing with the frozen stream, the tiny moose, the rocky spur, the mountains, the sky, the colors and the light. Change only the rendering:
+- the man and his clothes rendered like the man in image 2: a simple game-character face with painted features, lower-resolution painted fabric texture with soft simple shading;
+- the fir forest keeps every single tree of image 1, each tree clearly drawn with its own shape, but painted with low-detail game textures like the trees in image 3: simple painted needle masses with snow on the branches, not dark blobs;
+- the snow, the rocks and the mountains painted with lower-resolution game textures and soft simple shading, like image 2 and image 4.
+Do not take anything else from images 2 to 4: not their composition, not their objects. Soft even white daylight, no warm light. Vertical 9:16, same size as image 1.

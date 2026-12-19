@@ -1,0 +1,12 @@
+# Plan 1, Higgsfield Happy Wan, mode Frames, 720p, 5 s. Start frame: keyframes_graded/01_ps2.png (= higgsfield/01/1_first_frame.png). No end frame. Sound: ignored in the edit.
+
+One single continuous shot from start to end, no cuts, no change of camera angle, no zoom, no change of colors or light. Static camera, it does not move. Natural real-time speed, not slow motion: a man waking up in the morning.
+Every movement:
+- 0 to 0.8 s: he lies on his back as in the first frame; his eyelids flutter and slowly open, he blinks twice, still sleepy.
+- 0.8 to 1.8 s: he takes a deep breath, his chest rises under the blanket, and he yawns widely: mouth wide open, eyes squeezed shut, eyebrows up.
+- 1.8 to 3.0 s: still yawning, he stretches his near arm (the one lying on the blanket in front) straight up above his head, fingers spread, his back arching slightly into the pillow.
+- 3.0 to 4.0 s: the yawn ends, his mouth closes, he lowers the arm in an arc and lets it drop back onto the blanket.
+- 4.0 to 5.0 s: he blinks and turns his head slowly towards the bright window, looking at the morning light.
+The blanket stays lying over his body; it only shifts slightly where his arm moves and rises a little with his breath; it never lifts by itself. His face, dark hair and grey sweater stay the same the whole time, no morphing; exactly two arms, the hand keeps five fingers.
+Everything else stays completely still: the skis and poles at the wall, the pictures, the TV, the radio, the candle, the jars, the window frame, the trees outside. The warm stripes of morning light on the blanket and the bed stay fixed in place.
+Keep the exact look, colors and softness of the first frame.

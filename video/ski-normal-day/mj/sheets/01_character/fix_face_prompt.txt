@@ -1,0 +1,7 @@
+# Editor on result_v2.webp. Erase ONLY the face in three panels:
+#  - front view: from under the goggles/fringe down to the chin, ear to ear; do not touch the beanie, goggles, collar;
+#  - side view: the profile face from under the beanie to the chin;
+#  - close-up on the right: from under the fringe down to the chin, ear to ear; do not touch the hair, collar, goggles at the neck.
+# Keep the same three style references attached. Then Submit Edit.
+
+Redraw only the erased areas and keep everything else unchanged. The erased areas are the face of the same man in three panels: the front view, the side profile view and the large close-up on the right. He is an adult man of 25, not a teenager: a slightly longer face with a defined jaw and chin, visible cheekbones, a straighter nose bridge, slightly narrower eyes with a calm look, brown eyes, dark straight eyebrows, clean shaven, fair light skin with a pale peach tone and no tan, only a light natural rosiness on the cheeks blended softly into the skin, no round blush spots. The hair, beanie, goggles and collar stay exactly as they are. It is the same face in all three panels. Same painted PlayStation 2 game rendering as the rest of the image: smooth painted shading, a soft sheen on the skin, simple painted features. --raw --no teenager, child, baby face, round blush spots, tan, blond hair, long hair, sunglasses, beard, stubble, black outlines, text

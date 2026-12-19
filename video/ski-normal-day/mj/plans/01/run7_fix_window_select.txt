@@ -1,0 +1,4 @@
+# Select-fix on run7_v3: select ONLY the four glass panes of the window (painting over the cross bars is fine). Not the wall, not the sill.
+# Plain text, no --params, no Add. Avoid words that are drawn literally ("flat", "cards", "low-poly").
+
+Redraw only the selected area and keep everything else unchanged. The wooden cross-shaped window frame stays in place. The view through the glass is a background from an early 2000s console game: low-detail painted textures, a few dark green fir trees with low-detail painted foliage and only small patches of snow, a smooth snowy slope, one soft distant mountain, a pale warm morning sky. The same warm morning light and colors as the room. Thin frost only along the edges of the glass.

@@ -1,0 +1,11 @@
+# Test of the ready-made PS1/PS2 style code by fofr (posted June 2024, V6 era).
+# Two runs, the same text, only --sv differs. Text-only: attach no images.
+
+RUN A (--sv 4, for V6-era codes):
+ps2, PlayStation 2 game cutscene screenshot, young man with short dark brown hair asleep on his back in a log bed in a wooden alpine chalet bedroom, grey-blue blanket, two red skis leaning on the log wall, old CRT TV on a wooden desk, frosty four-pane window on the right with snowy fir trees and sharp white mountains outside, warm morning sunlight from the right --ar 9:16 --raw --sref 3123081298 1054872862 --sv 4
+
+RUN B (--sv 6, for V6.1-era codes):
+ps2, PlayStation 2 game cutscene screenshot, young man with short dark brown hair asleep on his back in a log bed in a wooden alpine chalet bedroom, grey-blue blanket, two red skis leaning on the log wall, old CRT TV on a wooden desk, frosty four-pane window on the right with snowy fir trees and sharp white mountains outside, warm morning sunlight from the right --ar 9:16 --raw --sref 3123081298 1054872862 --sv 6
+
+RUN C (no style code at all, text only, for comparison):
+ps2, PlayStation 2 game cutscene screenshot, young man with short dark brown hair asleep on his back in a log bed in a wooden alpine chalet bedroom, grey-blue blanket, two red skis leaning on the log wall, old CRT TV on a wooden desk, frosty four-pane window on the right with snowy fir trees and sharp white mountains outside, warm morning sunlight from the right, low-poly characters, low-resolution blurry textures, early 2000s console graphics --ar 9:16 --raw

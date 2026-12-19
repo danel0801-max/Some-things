@@ -1,0 +1,9 @@
+Edit image 1. Keep everything in image 1 exactly as it is: the camera, the composition, the man, his face, hair, pose and clothes, every object and its position, the window and its frame, the colors of the objects. Change only the rendering, so that it looks like the same video game as image 2, a PlayStation 2 era game cutscene:
+- textures like in image 2: lower resolution, hand-painted, less fine detail, slightly grimy and worn wood;
+- lighting like in image 2: a strong warm low morning sun through the window, hard-edged golden light stripes from the window frame across the blanket, his top and the log wall, deeper warm shadows, higher contrast;
+- the view through the window painted like the trees outside the window in image 2: simple game trees with flat painted foliage, a plain snowy slope and a simple mountain shape, painted as one game backdrop texture;
+- his skin and his hand like a game character in image 2: smooth painted shading, simple shapes, the same fair skin tone as now;
+- the blanket and the top with painted folds instead of fine fabric texture;
+- the candle and the two jars as simple low-poly shapes with 8 flat sides.
+Take nothing else from image 2: not the surfer, not his blond hair or tanned skin, not the patterned shorts, not the surfboard, posters, louvre window, eucalyptus trees or the caption text.
+Vertical 9:16 frame, same size as image 1.

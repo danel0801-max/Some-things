@@ -1,0 +1,274 @@
+{
+ "note": "v4 (2026-12-19): ends with the loud part of the song (video 54.12 = song 107.75); lift 8a removed; packing at real speed; plan 12 cut before he turns to the camera; longer shots.",
+ "music": {
+  "file": "music/sweet_reminder.m4a",
+  "parts": [
+   [
+    53.63,
+    107.75
+   ]
+  ],
+  "fade_out": 0.3,
+  "note": "Full song LOVI - Sweet Reminder (bought in iTunes). Original surfer clip = song from 53.63 s (measured on the exported file: soundtrack envelope matches original with 0 lag). Continues naturally, no repeat."
+ },
+ "segments": [
+  {
+   "plan": "01",
+   "clip": "clips/01_wan_v1.mp4",
+   "src": [
+    1.2,
+    2.99
+   ],
+   "start": 0.0,
+   "end": 1.79,
+   "gain": [
+    0.996,
+    0.966,
+    0.939
+   ],
+   "sat": 1.024
+  },
+  {
+   "plan": "02",
+   "clip": "clips/02_wan_v1.mp4",
+   "src": [
+    0.0,
+    1.83
+   ],
+   "start": 1.79,
+   "end": 3.62,
+   "gain": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "sat": 1.0
+  },
+  {
+   "plan": "03",
+   "clip": "clips/03_v2.mp4",
+   "src": [
+    0.3,
+    3.56
+   ],
+   "start": 3.62,
+   "end": 6.88,
+   "gain": [
+    0.996,
+    0.978,
+    0.976
+   ],
+   "sat": 1.011
+  },
+  {
+   "plan": "04",
+   "clip": "clips/04_v2.mp4",
+   "src": [
+    1.7,
+    3.4
+   ],
+   "start": 6.88,
+   "end": 8.46,
+   "gain": [
+    1.013,
+    1.016,
+    1.021
+   ],
+   "sat": 1.0
+  },
+  {
+   "plan": "05",
+   "clip": "clips/05_wan_v1.mp4",
+   "src": [
+    0.2,
+    4.658
+   ],
+   "start": 8.46,
+   "end": 12.918,
+   "gain": [
+    1.019,
+    1.02,
+    1.009
+   ],
+   "sat": 1.009
+  },
+  {
+   "plan": "06",
+   "clip": "clips/06_v1.mp4",
+   "src": [
+    0.2,
+    2.171
+   ],
+   "start": 12.918,
+   "end": 14.889,
+   "gain": [
+    1.029,
+    1.028,
+    1.032
+   ],
+   "sat": 1.0
+  },
+  {
+   "plan": "07",
+   "clip": "clips/07_v1.mp4",
+   "src": [
+    0.3,
+    2.764
+   ],
+   "start": 14.889,
+   "end": 17.353,
+   "gain": [
+    1.004,
+    1.008,
+    1.018
+   ],
+   "sat": 1.0
+  },
+  {
+   "plan": "08",
+   "clip": "clips/08_v1.mp4",
+   "src": [
+    0.4,
+    4.836
+   ],
+   "start": 17.353,
+   "end": 21.789,
+   "gain": [
+    0.995,
+    1.0,
+    1.008
+   ],
+   "sat": 1.044
+  },
+  {
+   "plan": "09",
+   "clip": "clips/09_wan_v1.mp4",
+   "src": [
+    1.5,
+    4.949
+   ],
+   "start": 21.789,
+   "end": 25.238,
+   "gain": [
+    1,
+    1,
+    1
+   ],
+   "sat": 1.15
+  },
+  {
+   "plan": "10",
+   "clip": "clips/10_wan_v1.mp4",
+   "src": [
+    0.0,
+    3.95
+   ],
+   "start": 25.238,
+   "end": 29.181,
+   "gain": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sat": 1.0,
+   "flash_out": 0.25
+  },
+  {
+   "plan": "11",
+   "clip": "clips/11_v2.mp4",
+   "src": [
+    0.0,
+    4.928
+   ],
+   "start": 29.181,
+   "end": 34.109,
+   "gain": [
+    0.989,
+    0.996,
+    1.005
+   ],
+   "sat": 1.0,
+   "flash_in": 0.35
+  },
+  {
+   "plan": "11a",
+   "clip": "clips/11a_wan_v1.mp4",
+   "src": [
+    0.4,
+    4.835
+   ],
+   "start": 34.109,
+   "end": 38.544,
+   "gain": [
+    1.098,
+    1.091,
+    1.104
+   ],
+   "sat": 1.131
+  },
+  {
+   "plan": "12",
+   "clip": "clips/12_v2.mp4",
+   "src": [
+    0.0,
+    1.45
+   ],
+   "start": 38.544,
+   "end": 40.023,
+   "gain": [
+    0.946,
+    0.958,
+    0.972
+   ],
+   "sat": 1.0
+  },
+  {
+   "plan": "13",
+   "clip": "clips/13_wan_v1.mp4",
+   "src": [
+    0.4,
+    4.835
+   ],
+   "start": 40.023,
+   "end": 44.458,
+   "gain": [
+    0.975,
+    0.981,
+    0.979
+   ],
+   "sat": 1.109
+  },
+  {
+   "plan": "14",
+   "clip": "clips/14_wan_v1.mp4",
+   "src": [
+    0.2,
+    4.636
+   ],
+   "start": 44.458,
+   "end": 48.894,
+   "gain": [
+    1,
+    1,
+    1
+   ],
+   "sat": 1.0
+  },
+  {
+   "plan": "16",
+   "clip": "clips/16_v2.mp4",
+   "src": [
+    0.0,
+    4.95
+   ],
+   "start": 48.894,
+   "end": 54.12,
+   "gain": [
+    0.978,
+    0.907,
+    0.903
+   ],
+   "sat": 1.202
+  }
+ ]
+}

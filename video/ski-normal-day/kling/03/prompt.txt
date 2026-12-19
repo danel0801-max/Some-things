@@ -1,0 +1,17 @@
+# Plan 3 v2, Kling 4.0 Flash, Keyframes, 720p, 5 s, no sound. First frame: keyframes_graded/03_ps2.png (= kling/03/1_first_frame.png). No end frame.
+# v1 rejected: the hand took the chocolate and came up with the sandwich, the sandwich vanished from the table.
+
+One single continuous shot from start to end, no cuts, no change of camera angle, no zoom, no change of colors or light. Static camera, it does not move. Real-time speed, not slow motion: the man packs briskly and confidently, one object at a time, and keeps moving during the whole 5 seconds.
+OBJECT RULES: there are exactly three objects to pack: one red thermos, one sandwich in aluminium foil, one brown chocolate bar. Each object stays lying exactly where it is on the table, untouched, until his hand picks up that object. Objects never disappear by themselves, never change into each other, never duplicate, never change size or color. His right hand carries only one object at a time and comes back empty before it takes the next one.
+Every movement:
+- 0 to 0.4 s: his right hand moves to the red thermos and his fingers close around its body. His left hand holds the open backpack.
+- 0.4 to 1.2 s: he lifts the thermos about 15 cm, moves it over the open backpack, lowers it upright into the bag, opens his fingers and lets go; the thermos is now inside. His empty right hand comes back out of the bag.
+- 1.2 to 1.5 s: his empty right hand moves to the sandwich in foil lying at the front of the table and his fingers close around it. The chocolate bar still lies untouched on the right.
+- 1.5 to 2.1 s: he lifts the sandwich, moves it over the bag, puts it in and lets go. His empty right hand comes back out.
+- 2.1 to 2.4 s: his empty right hand moves to the chocolate bar on the right and picks it up between thumb and fingers.
+- 2.4 to 2.9 s: he moves the chocolate bar over the bag, slips it in and lets go. Now the table is empty.
+- 2.9 to 3.9 s: he closes the backpack: his left hand holds the bag still, his right hand takes the zipper slider and pulls it along the top of the backpack until it is closed.
+- 3.9 to 5 s: he grabs the closed backpack by its top handle with his right hand and lifts it off the table.
+His head follows his hands, he looks down at what he packs; his face, short dark hair and grey sweater stay exactly the same, no morphing. The sleeves fold naturally when his arms bend. The backpack stays the same dark grey flat backpack.
+Everything else stays completely still: the skis in the rack, the door, the window with the snowy trees, the ceiling beams, the table. The white daylight from the window stays the same.
+Keep the exact look, colors and softness of the first frame.

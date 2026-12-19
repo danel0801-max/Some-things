@@ -1,0 +1,9 @@
+# Edit on keyframes/character_sheet_ps2.webp (= 01_character/run2_v4). Select, plain text, no --params, no Add.
+# Select:
+#  - front, side, back views: the whole figure except the face: beanie with goggles, jacket, backpack with straps
+#    (in the side view also the part sticking out behind his back), gloves, pants, boots. In the back view also the whole head.
+#  - close-up: everything below the chin: jacket collar, jacket, backpack straps and chest strap, goggles at the neck, the black top.
+#    Do not touch the face and hair.
+# Text names only what we want (lesson from 01_character).
+
+Redraw only the selected areas and keep everything else unchanged. The same man in the same poses, now dressed for home. In the three full body views his head is bare and shows his short very dark brown, almost black hair with a fringe, the same hair as in the close-up on the right. He wears a plain mid-grey long-sleeve top with a round neckline, slightly loose; long loose dark navy-blue pajama pants in one plain color down to the ankles; grey wool socks with a white band around the top edge, on normal-sized feet standing flat on the snow. His hands are bare, with the same fair skin as his face. Behind him there is only the plain blue sky and white snow. In the close-up on the right he wears the same plain mid-grey top with a round neckline. All clothes are plain solid colors. Same painted PlayStation 2 game style as the rest of the image: hand-painted textures, painted cloth folds, soft painted shadows in the creases, low-poly silhouettes, simplified game hands.

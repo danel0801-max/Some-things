@@ -1,0 +1,3 @@
+# Optional Select-fix on run7_v3: select ONLY the hair (not the face, not the pillow). Plain text, no --params, no Add.
+
+Redraw only the selected area and keep everything else unchanged. Short very dark brown, almost black hair: a fringe of a few chunky strands on the forehead, short at the sides above the ear and short at the back, the same hair as before, painted in the same game style and the same warm light as the rest of the image.

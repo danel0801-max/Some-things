@@ -1,0 +1,12 @@
+# Plan 12, Kling 4.0 Flash, Keyframes, 720p, 5 s, no sound. First frame: keyframes_graded/12_ps2.png. No end frame. In the edit ~1.8 s. No snow bursts.
+
+The video starts EXACTLY from the first frame, with the same framing. One single continuous shot from start to end, no cuts, no zoom, no change of colors or light. Static camera over his shoulder; it does not move. Calm real-time speed, not slow motion.
+OBJECT RULES: exactly one man (on the left, seen over his shoulder: dark beanie with teal band and orange goggles on it, fair skin, dark hair, brick-red jacket, backpack strap) and exactly one tiny moose in the clearing far below; the moose stays tiny, much smaller than the fir trees around it. No snow bursts, no flying snow, no blowing snow.
+Every movement:
+- 0 to 1.5 s: he stands still on the ridge, looking out over the valley; he breathes calmly, his shoulders rise and fall slightly.
+- 1.5 to 3.0 s: he turns his head a little further to the right, following something in the valley, his eyes narrowing slightly against the light.
+- 3.0 to 5.0 s: a faint calm smile appears on his face; he stays looking at the valley.
+- Far below in the clearing, the tiny moose slowly raises its head and turns it up towards the ridge, then stands still, looking up.
+The whole time: the fir forest, the frozen stream, the rocky spur, the jagged peaks and the sky stay completely still; only a very light breeze moves the edge of his collar a little. His face, beanie and jacket stay the same, no morphing.
+The white daylight and the colors stay the same.
+Keep the exact look, colors and softness of the first frame.

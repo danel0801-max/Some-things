@@ -1,0 +1,15 @@
+# Системный мусор
+.DS_Store
+
+# Видео — тяжёлое, в репозиторий не кладём
+*.mp4
+*.mov
+*.webm
+
+# Файлы больше 50 МБ (GitHub их не принимает или ругается)
+models/padel-racket-keychain/export/keychain_assembly.step
+models/padel-racket-keychain/export/_old_versions/padel_racket_keychain.step
+
+# Python
+__pycache__/
+*.pyc

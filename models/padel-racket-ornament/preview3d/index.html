@@ -1,0 +1,212 @@
+<title>Ракетка Bajada 3D</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+  /* layout: one big turntable stage, a slim control strip under it */
+  :root {
+    --bg: #f1f3ea;
+    --stage: #dfe3d2;
+    --fg: #1d2210;
+    --muted: #5d6449;
+    --line: #c9cfb6;
+    --chip: #ffffff;
+    --accent: #8a9600;
+    --font-ui: "Manrope", "Helvetica Neue", Arial, sans-serif;
+    --font-data: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15170f; --stage: #2a2e23; --fg: #eef1e2; --muted: #a3aa8c;
+      --line: #3a3f2c; --chip: #2a2e22; --accent: #c8d43a; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15170f; --stage: #2a2e23; --fg: #eef1e2; --muted: #a3aa8c;
+    --line: #3a3f2c; --chip: #2a2e22; --accent: #c8d43a; color-scheme: dark;
+  }
+  html, body { height: 100%; }
+  body {
+    background: var(--bg); color: var(--fg); font-family: var(--font-ui);
+    display: flex; flex-direction: column; gap: 12px;
+    padding-block: 12px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    box-sizing: border-box;
+  }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+  h1 { font-size: 1.25rem; font-weight: 800; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+  .spec { font-family: var(--font-data); font-size: 0.78rem; color: var(--muted); }
+  #stage {
+    position: relative; flex: 1 1 auto; min-height: 340px; width: 100%;
+    background: var(--stage); border-radius: 14px; overflow: hidden; touch-action: none;
+  }
+  #stage canvas { display: block; width: 100%; height: 100%; }
+  #status { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); font-size: 0.9rem; pointer-events: none; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; }
+  .group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-right: 4px; }
+  button {
+    font: 600 0.85rem var(--font-ui); color: var(--fg); background: var(--chip);
+    border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 7px;
+  }
+  button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; border: 1px solid rgba(0,0,0,.15); }
+  .hint { font-size: 0.8rem; color: var(--muted); }
+</style>
+
+<header>
+  <h1>Ёлочная игрушка Bajada Padel Club</h1>
+  <span class="spec">110 × 62,9 × 7,5 мм · PLA · белые вставки 0,8 мм · лунки 1 мм</span>
+</header>
+
+<div id="stage"><div id="status">Загружаю модель…</div></div>
+
+<div class="controls">
+  <div class="group" role="group" aria-label="Вид">
+    <span class="label">Вид</span>
+    <button type="button" id="v-front">Bajada</button>
+    <button type="button" id="v-back">Паделист</button>
+    <button type="button" id="v-side">Сбоку</button>
+    <button type="button" id="v-top">Канал под леску</button>
+    <button type="button" id="v-spin" aria-pressed="true">Вращение</button>
+  </div>
+  <div class="group" role="group" aria-label="Цвет корпуса">
+    <span class="label">Корпус</span>
+    <button type="button" data-color="#BECF00" aria-pressed="true"><span class="dot" style="background:#BECF00"></span>Bright Green</button>
+    <button type="button" data-color="#F5547C" aria-pressed="false"><span class="dot" style="background:#F5547C"></span>Hot Pink</button>
+    <button type="button" data-color="#FF6A13" aria-pressed="false"><span class="dot" style="background:#FF6A13"></span>Orange</button>
+  </div>
+  <span class="hint">Крутите пальцем или мышью, приближайте щипком или колёсиком.</span>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+(function () {
+  const stage = document.getElementById("stage");
+  const status = document.getElementById("status");
+  const css = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.0;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  stage.appendChild(renderer.domElement);
+
+  const scene = new THREE.Scene();
+  const setBg = () => { scene.background = new THREE.Color(css("--stage")).convertSRGBToLinear(); };
+  setBg();
+  try { matchMedia("(prefers-color-scheme: dark)").addEventListener("change", setBg); } catch (e) {}
+
+  const camera = new THREE.PerspectiveCamera(30, 1, 1, 5000);
+  scene.add(camera);
+
+  // soft overall light, low so the dimples keep their shade
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8f7a, 0.35));
+  // key light rides with the camera, straight from above at a raking angle: every dimple shows its wall
+  const key = new THREE.DirectionalLight(0xffffff, 2.3);
+  key.position.set(0, 160, 55);
+  key.castShadow = true;
+  key.shadow.mapSize.set(4096, 4096);
+  key.shadow.bias = -0.0004;
+  key.shadow.normalBias = 0.25;
+  const sc = key.shadow.camera; sc.left = -80; sc.right = 80; sc.top = 80; sc.bottom = -80; sc.near = 1; sc.far = 600;
+  camera.add(key);
+  scene.add(key.target);
+  // gentle fill from the front, slightly below, no shadow
+  const fill = new THREE.DirectionalLight(0xffffff, 0.4);
+  fill.position.set(0, -30, 120);
+  camera.add(fill);
+  scene.add(fill.target);
+
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.08;
+  controls.autoRotate = true;
+  controls.autoRotateSpeed = 1.2;
+
+  let model = null, centre = new THREE.Vector3(), size = 110, topY = 30, bodyMat = null;
+
+  function resize() {
+    const w = stage.clientWidth, h = stage.clientHeight;
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h; camera.updateProjectionMatrix();
+  }
+  window.addEventListener("resize", resize);
+
+  function fitDistance() {
+    const fov = THREE.MathUtils.degToRad(camera.fov);
+    const fitH = (size * 0.62) / Math.tan(fov / 2);
+    const fitW = fitH / Math.min(camera.aspect, 1);
+    return Math.max(fitH, fitW * 0.55);
+  }
+  function view(dir, target, dist) {
+    controls.target.copy(target);
+    camera.position.copy(target).add(dir.clone().normalize().multiplyScalar(dist));
+    camera.up.set(0, 1, 0);
+    controls.update();
+  }
+  const spinBtn = document.getElementById("v-spin");
+  function setSpin(on) { controls.autoRotate = on; spinBtn.setAttribute("aria-pressed", String(on)); }
+  spinBtn.addEventListener("click", () => setSpin(!controls.autoRotate));
+  document.getElementById("v-front").addEventListener("click", () => { setSpin(false); view(new THREE.Vector3(0, 0, 1), centre, fitDistance()); });
+  document.getElementById("v-back").addEventListener("click", () => { setSpin(false); view(new THREE.Vector3(0, 0, -1), centre, fitDistance()); });
+  document.getElementById("v-side").addEventListener("click", () => { setSpin(false); view(new THREE.Vector3(1, 0, 0.05), centre, fitDistance()); });
+  document.getElementById("v-top").addEventListener("click", () => {
+    setSpin(false);
+    view(new THREE.Vector3(0.35, 1.0, 0.8), new THREE.Vector3(0, topY - 3, 0), 45);
+  });
+
+  const colourButtons = document.querySelectorAll("[data-color]");
+  colourButtons.forEach((b) => b.addEventListener("click", () => {
+    colourButtons.forEach((o) => o.setAttribute("aria-pressed", String(o === b)));
+    if (bodyMat) bodyMat.color.set(b.dataset.color).convertSRGBToLinear();
+  }));
+
+  function show(gltf) {
+    model = gltf.scene;
+    model.traverse((o) => {
+      if (!o.isMesh) return;
+      o.castShadow = true; o.receiveShadow = true;
+      const m = o.material;
+      m.roughness = 0.55; m.metalness = 0.0;
+      if (m.name === "body") bodyMat = m;
+    });
+    scene.add(model);
+    const box = new THREE.Box3().setFromObject(model);
+    box.getCenter(centre);
+    const s = new THREE.Vector3(); box.getSize(s);
+    size = Math.max(s.x, s.y, s.z); topY = box.max.y;
+    controls.minDistance = size * 0.25; controls.maxDistance = size * 5;
+    resize();
+    view(new THREE.Vector3(0.45, 0.15, 1), centre, fitDistance());
+    status.hidden = true;
+  }
+
+  fetch("ornament_110.b64.txt")
+    .then((r) => r.text())
+    .then((t) => {
+      const bin = atob(t.replace(/\s+/g, ""));
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      new THREE.GLTFLoader().parse(bytes.buffer, "", show, () => { status.textContent = "Не удалось открыть модель."; });
+    })
+    .catch(() => { status.textContent = "Не удалось загрузить модель. Обновите страницу."; });
+
+  resize();
+  (function loop() {
+    requestAnimationFrame(loop);
+    key.target.position.copy(controls.target);
+    fill.target.position.copy(controls.target);
+    controls.update();
+    renderer.render(scene, camera);
+  })();
+})();
+</script>

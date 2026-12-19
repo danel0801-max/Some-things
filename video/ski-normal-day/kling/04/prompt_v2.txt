@@ -1,0 +1,15 @@
+# Plan 4 v2, Kling 4.0 Flash, Keyframes, 720p, 5 s, no sound. First frame: keyframes_graded/04_ps2.png (= kling/04/1_first_frame.png). No end frame.
+# v1 problems: did not start from the first frame (hand gone, clamp lifted), clamp never lay flat, snow brushing became a snow explosion + a stray figure.
+
+The video starts EXACTLY from the first frame: the gloved hand is already on the left touching the open rear clamp arm, the arm is open at the same angle. One single continuous shot from start to end, no cuts, no change of camera angle, no zoom, no change of colors or light. Static camera above the back of the car roof, it does not move. Real-time speed, firm practised movements, not slow motion.
+OBJECT RULES: exactly two red skis lying side by side, tips towards the front of the car; they never move, bend, duplicate or change length. The FRONT clamp (far from the camera) is already closed and does not move at all. The REAR clamp arm (near the camera) is hinged at its LEFT end on the rear cross bar; it moves only because the hand pushes it. Only one hand in the frame, nobody else. The car does not move. No snow flies.
+Every movement:
+- 0 to 0.3 s: as in the first frame, his black-gloved hand rests on the open rear clamp arm.
+- 0.3 to 1.2 s: he pushes the raised right end of the arm down; the arm swings down around its hinge at the left end, smoothly and steadily, until it lies completely flat ON TOP of both skis, exactly along the rear cross bar and parallel to the front clamp.
+- 1.2 to 1.8 s: his palm presses down firmly on the right end of the closed arm; it locks with a small jolt and now holds both skis tight against the bar, the same way the front clamp does.
+- 1.8 to 2.6 s: he grips the closed arm and gives it one short tug upward to check; it stays shut, flat on the skis.
+- 2.6 to 3.6 s: he lets go; his hand slides back to the left along the closed clamp and lifts off.
+- 3.6 to 5 s: the hand leaves the frame on the left; everything stays still, the closed rear clamp stays flat on the skis.
+The glove keeps its shape and five fingers; the brick-red sleeve folds naturally.
+Everything else stays completely still: the log cabin, the fir trees, the snow, the shadows, the cross bars and the front clamp. The morning light stays the same.
+Keep the exact look, colors and softness of the first frame.

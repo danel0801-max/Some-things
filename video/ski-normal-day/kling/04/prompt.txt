@@ -1,0 +1,14 @@
+# Plan 4, Kling 4.0 Flash, Keyframes, 720p, 5 s, no sound. First frame: keyframes_graded/04_ps2.png (= kling/04/1_first_frame.png). No end frame.
+
+One single continuous shot from start to end, no cuts, no change of camera angle, no zoom, no change of colors or light. Static camera above the back of the car roof, it does not move. Real-time speed, not slow motion: quick, firm, practised movements.
+OBJECT RULES: exactly two red skis lying side by side on the roof rack, tips towards the front of the car; they never move, bend, duplicate or change length. The FRONT ski clamp (far from the camera) is already closed and stays completely still the whole time. Only the REAR clamp (near the camera, now open at an angle) moves, and only because his hand moves it. The car does not move.
+Every movement:
+- 0 to 0.4 s: his black-gloved hand, coming in from the left with the brick-red sleeve, moves onto the middle of the open rear clamp arm and his fingers spread on top of it.
+- 0.4 to 1.1 s: he pushes the arm down; it swings down around its hinge at its left end until it lies flat across both skis on the rear cross bar, covering the bindings area like the front clamp does.
+- 1.1 to 1.5 s: his hand slides along the closed arm to its right end and presses the latch down firmly; the arm clicks shut and gives a tiny jolt.
+- 1.5 to 2.1 s: he grips the closed arm and gives it a short tug upward to check it; it stays shut.
+- 2.1 to 3.6 s: with the side of his hand he quickly brushes the loose snow off the white roof next to the right ski, two short sweeps; a little powder flies off the roof edge.
+- 3.6 to 5 s: his hand pulls back to the left and out of the frame.
+The glove keeps its shape, five fingers, no extra hands. The sleeve folds naturally.
+Everything else stays completely still: the log cabin, the fir trees, the snow, the shadows, the roof rack bars and the front clamp. The morning light stays the same.
+Keep the exact look, colors and softness of the first frame.

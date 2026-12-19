@@ -1,0 +1,14 @@
+# Plan 9, Higgsfield Happy Wan, mode Frames, 720p, 5 s. Start frame: keyframes_graded/09_ps2.png. No end frame. In the edit ~2.2 s.
+
+The video starts exactly from the first frame. One single continuous shot from start to end, no cuts, no zoom, no change of colors or light. A chase camera follows the skier from behind and a little above at exactly the same distance, moving down the steep piste with him, so he stays in the lower middle of the frame at the same size. Fast real-time speed, NOT slow motion: a strong skier making quick, rhythmic short-radius turns straight down the fall line, one turn about every 0.7 seconds.
+OBJECT RULES: exactly one skier, exactly two red skis that stay parallel and close together and keep their full length, exactly two black poles; his brick-red jacket with the grey chevrons, dark grey backpack (tight on his back, it does not swing), dark beanie and black pants stay the same, no morphing.
+Every movement:
+- 0 to 0.4 s: he finishes the current turn: both skis across the slope pointing to the right, on their edges, a short fan of snow sprays out from the tails; his right pole touches the snow beside his right boot.
+- 0.4 to 0.6 s: he rises slightly and his skis flatten for a moment: the edge change.
+- 0.6 to 1.2 s: turn to the left: his legs and both skis swing together under his body until the skis point down to the left across the slope, knees bent and angled into the turn, snow sprays out from the tails; his left pole touches the snow.
+- 1.2 to 1.9 s: turn to the right the same way, skis swing back to point to the right, snow spray, right pole touch.
+- 1.9 to 5.0 s: he keeps linking turns in the same rhythm: left, right, left, right.
+During all turns his upper body stays quiet and faces down the slope towards the valley; only his legs and skis swing from side to side beneath him, like a pendulum. Behind him a chain of short S-shaped carved tracks appears in the corduroy snow.
+While the camera moves down: the snow surface streams towards the bottom of the frame, the fir trees and orange poles on the left slide past and backwards, the small skiers further down slowly come closer; the valley, the lake, the town and the mountains move only very slightly.
+The white daylight and the colors stay the same.
+Keep the exact look, colors and softness of the first frame.

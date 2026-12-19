@@ -1,0 +1,15 @@
+{
+  "reference_images": {
+    "image_1": "THE FRAME TO EDIT. Keep everything in it exactly as it is, pixel for pixel, except the one hand described below.",
+    "image_2": "HAND REFERENCE: the hand of a sleeping man in the same pose, from the original 2004 console game cutscene we copy. Take only HOW the hand is made: a simple low-poly hand, fingers as simple smooth shapes, skin as one soft painted texture with baked warm light, slightly blurry, only faint painted knuckles and nails, no sharp detail. Do NOT take its tanned skin color and do NOT take the floral shorts."
+  },
+  "task": "Edit only the man's hand resting on the blanket in the lower left of image 1.",
+  "edit_instructions": [
+    "Redraw that hand exactly in the style of the hand in image 2: a simple low-poly game hand, simple smooth fingers, one soft painted skin texture with baked light, slightly blurry, only faint painted knuckles and nails, no realistic detail.",
+    "Keep the same position, size and angle of the hand, the same fair skin tone as his face, and the same grey thermal sleeve and wrist.",
+    "The hand keeps lying on the grey-blue blanket in the same light and shadow, with the warm light stripes crossing it."
+  ],
+  "keep_unchanged": "the whole rest of image 1: the man's face and hair, his clothes, the blanket, the bed, the room, the window and the view, the skis, the TV, the shelves, the light stripes, the colors and the framing",
+  "style": "early 2000s PlayStation 2 game cutscene screenshot, low-poly character model with low-resolution blurry textures",
+  "negative_prompt": "realistic hand, sharp detailed knuckles, sharp fingernails, skin wrinkles, veins, extra fingers, tanned skin, floral pattern, photorealistic, text, logos, watermark"
+}

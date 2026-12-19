@@ -1,0 +1,4 @@
+# Select-fix on mj/plans/07/pass1/pass1_v3.webp (user pick 2026-12-17). Plain text, no --params, no Add.
+# Select: the "CAFE" sign on the log hut's gable + the small sign on its left wall (top-left of the frame).
+
+Redraw only the selected area and keep everything else unchanged. The log cafe hut has no signs and no letters: plain painted log walls and a plain wooden gable under the snowy roof, a small dark window. The same simple painted game rendering and the same white daylight as the rest of the image.

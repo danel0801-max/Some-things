@@ -1,0 +1,14 @@
+{
+  "reference_images": {
+    "image_1": "THE FRAME TO EDIT. Keep everything in it exactly as it is, except the two socks and the floor texture described below: the bed, the walls, the stove, the jacket and beanie on the hooks, the shelf, the firewood, the boots, the gloves, the rug, the bag, the navy pants and the positions of the feet stay unchanged.",
+    "image_2": "FEET REFERENCE from the original 2004 console game cutscene: take only HOW the feet are built and painted: simple low-poly shapes whose outline at the heel, the toes and the ankle is made of a few straight segments, smooth shading inside, one soft blurry painted texture, warm baked light. Do NOT take the bare skin or the tanned color."
+  },
+  "task": "Two changes only: the socks and the floor.",
+  "edit_instructions": [
+    "SOCKS: rebuild both feet exactly like the feet in image 2, a simple low-poly game foot with visibly straight-segmented outlines at the heel, the toes and the ankle, and dress them in grey socks: the sock is only one low-resolution blurry grey texture painted on the foot with a simple white band at the top. No knit loops, no ribbing, no fabric detail, no realistic wool.",
+    "FLOOR: the planks in the lower half get a low-resolution, blurry, repeating wood texture like the floor in image 2, darker and warmer; the area under the bed near the camera falls into deep warm-brown shadow; keep only two or three bright warm sun stripes crossing the floor from the same direction as now."
+  ],
+  "keep_unchanged": "composition, camera, every object, all colors except the darker floor",
+  "style": "early 2000s PlayStation 2 game cutscene screenshot, low-poly models with smooth shading, low-resolution blurry painted textures, baked warm lighting",
+  "negative_prompt": "realistic knit socks, wool fibers, ribbing, high-resolution textures, sharp wood grain, photorealistic, bare feet, tanned skin, text, logos, watermark"
+}

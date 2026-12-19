@@ -1,0 +1,4 @@
+# Inpaint pass on result_v3: erase ONLY the hand (lower left), the candle and the two jars on the desk.
+# Keep the same three style references attached.
+
+Redraw only the erased areas and keep everything else unchanged. The hand in the lower left corner: a simple low-poly video game hand resting on the blanket, four fingers as soft blocky shapes pressed close together, smooth soft shading with no flat-shaded facets and no seams between finger segments, the same light peach skin tone as the face, soft blurry low-resolution texture. The candle and the two glass jars on the desk: simple low-poly octagonal cylinders, the top rim is an 8-sided polygon with faint vertical edges, smooth shading, soft blurry textures. PlayStation 2 era game look, warm morning light from the window on the right. --raw --no realistic skin, wooden hand, robot hand, black outlines, text

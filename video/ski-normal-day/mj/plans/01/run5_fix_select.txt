@@ -1,0 +1,4 @@
+# Select-fix on run5_v1 (small areas only). Select: the top ends of both red skis (the upper ~10% of each ski) and the candle on the desk.
+# Plain text in "Describe changes to make...", no --params, no Add.
+
+Redraw only the selected areas and keep everything else unchanged. The top ends of both red skis are black: a short black section at the tip of each ski, with the same shape, size and position as now. The white candle on the desk is an unlit octagonal prism with visible flat sides, the same size and position as now. Painted in the same game style and lighting as the rest of the image.

@@ -1,0 +1,16 @@
+# Plan 11 v2, Kling 4.0 Flash, Keyframes, 720p, 5 s, no sound. First frame: keyframes_graded/11_ps2.png. No end frame.
+# v1 rejected: far too much steam (big clouds over his face). User: significantly less steam.
+
+The video starts EXACTLY from the first frame, with the same framing. One single continuous shot from start to end, no cuts, no change of camera angle, no zoom, no change of colors or light. Static camera, it does not move. Natural real-time speed, not slow motion.
+STEAM RULES: only a little steam. Within the first half second the steam over the cup thins out to a faint, thin, semi-transparent wisp, and only a thin faint wisp rises from the thermos neck; the wisps stay small, close to the cup and the thermos, and never grow into clouds; his face and the background are never covered by steam; no breath clouds from his mouth.
+OBJECT RULES: exactly one man sitting on the bench; exactly one sandwich in foil in his right hand, exactly one red cup in his left hand, one red thermos on the table, his gloves and backpack on the table, two red skis and two poles standing behind him; none of them change shape, size, color or number. No snow bursts, no flying snow.
+Every movement:
+- 0 to 0.8 s: he bites off a piece of the sandwich held at his mouth, then lowers the sandwich a little, chewing.
+- 0.8 to 1.8 s: chewing, he lifts the red cup in his left hand to his mouth.
+- 1.8 to 2.8 s: he takes a careful sip from the cup, then lowers it to chest height.
+- 2.8 to 3.8 s: he smiles, satisfied, still chewing.
+- 3.8 to 5.0 s: he looks out at the mountains, chewing slowly, the sandwich still in his right hand.
+His bare hands keep five fingers; his face, beanie with the goggles on it and jacket stay the same, no morphing.
+Everything else stays completely still: the table, the bench, the skis, the poles, the fir trees, the mountains, the sky.
+The white daylight and the colors stay the same.
+Keep the exact look, colors and softness of the first frame.

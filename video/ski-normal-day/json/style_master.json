@@ -1,0 +1,98 @@
+{
+  "style_name": "PS2-era everyday ski day in the Alps",
+  "usage": "Paste the whole JSON into Gemini together with the attached images listed in 'reference_images'. Only 'reference_images' and 'scene' change from plan to plan.",
+  "prompt_template": "Early 2000s PlayStation 2 video game cutscene screenshot, in-game 3D render, rendered exactly like the attached style frames from the original video and like the attached character and prop sheets: hand-painted game textures with painted cloth folds and slight wear, smooth painted shading on skin, hair as chunky painted strands, low-poly silhouettes, baked lighting with soft shadows and gentle bloom, a painted game backdrop in the distance, natural colors, game camera, vertical 9:16 frame",
+  "medium": {
+    "type": "in-game screenshot of a 3D video game cutscene",
+    "era": "2002–2006, Sony PlayStation 2 / early Xbox generation",
+    "main_style_reference": "the base frame (image 1) and any attached frames from the original video ARE the target rendering: copy their texture resolution, painted textures, wear, shading and lighting look exactly; only the content changes",
+    "feel": "nostalgic, everyday ski day seen through old console graphics",
+    "not": "not a photo, not modern AAA graphics, not a digital painting, not an illustration, not a picture postcard, not concept art, not a cartoon, not anime, not pixel art, not faceted low-poly art"
+  },
+  "characters": {
+    "geometry": "low polygon count shown only in the silhouette: angular shoulders, elbows and knees, chunky boots; hands are simplified game hands exactly like on the character sheets, fingers together, smooth shading, the same skin tone as the face",
+    "faces": "exactly the face from the character sheet: painted features on the texture, calm expression, smooth shading",
+    "hair": "a few chunky painted strands, as on the character sheet",
+    "clothing": "one texture per garment as on the sheets, folds and seams painted on, slight painted wear, matte fabric",
+    "pose": "slightly stiff animation-frame poses",
+    "skin": "smooth shading, no pores; skin tone exactly as on the character sheet (our hero has fair skin, not tanned, no blush)"
+  },
+  "props_and_architecture": {
+    "geometry": "simple boxy meshes with small bevels, chunky wooden furniture",
+    "round_objects": "small round objects (thermos, cups, candles, jars, poles, lamps, stovepipes) are low-poly prisms with 6 to 8 flat sides; car wheels have 12 sides",
+    "textures": "low-resolution hand-painted textures like in the original video: wood logs and planks with painted grain and slight grime, snow, stone; graphics on the skis exactly as on the prop sheet",
+    "materials": "mostly matte; glass uses fake reflections; metal is flat grey with a cheap specular highlight"
+  },
+  "environment": {
+    "background": "a painted game backdrop like in the original video: readable snowy mountains, fir forests and a valley in simple painted textures; fir trees as simple textured game models or cards; never a fluffy picture-postcard illustration",
+    "background_sharpness": "the distance stays readable to the horizon, no fog, no haze, no depth-of-field blur",
+    "midground": "valley with a small alpine village, fir forests as simple game trees",
+    "terrain": "smooth snow slopes with soft painted shading, ski tracks as texture decals, sparse tiny skier figures in the distance only when the scene asks for them"
+  },
+  "lighting": {
+    "model": "baked pre-computed lighting with soft, slightly blurry shadows; no ray tracing; no ambient occlusion detail",
+    "effects": "gentle bloom around the sun and bright snow, warm glow from windows and fire; no lens dirt",
+    "contrast": "medium, shadows lifted, never crushed to black",
+    "sun_side": "outdoors the sun is on the RIGHT side of the frame and shadows fall to the left, in every outdoor scene of the series unless the scene says otherwise"
+  },
+  "lighting_presets": {
+    "sunrise_interior": "early morning: low warm golden sun shining through the window, sharp-edged warm light stripes on the bed, walls and floor, the rest of the room in soft cool shadow",
+    "bright_alpine_day": "clear blue sky with a few thin clouds, crisp white snow, warm sunlight on the peaks",
+    "golden_hour": "low sun near the horizon, orange-peach sky, pink alpenglow on snowy peaks, long warm shadows on the snow",
+    "blue_hour_dusk": "deep indigo-violet sky, mountains in cool blue-lavender light, warm orange light from windows and fire"
+  },
+  "color_palette": {
+    "snow_and_peaks": [
+      "#BCB6BB",
+      "#E8E4EC",
+      "#8A808D"
+    ],
+    "wood_and_stone": [
+      "#472B22",
+      "#825A44",
+      "#3E2017"
+    ],
+    "forest_and_valley": [
+      "#435349",
+      "#4B6154",
+      "#717665"
+    ],
+    "sky_day": [
+      "#4F7FC8",
+      "#8CB4E6"
+    ],
+    "sky_sunset": [
+      "#F09C52",
+      "#D89D6B",
+      "#CFA995"
+    ],
+    "accents": "hero jacket brick red #B03A2E, ski red #C0241E, thermos bright red #D2261E",
+    "grading": "natural, slightly muted colors like the original video, warm only where the sun hits, mild console-era color compression"
+  },
+  "camera": {
+    "aspect_ratio": "9:16 vertical",
+    "resolution_feel": "native ~640x480 upscaled to 720x1280: soft edges and slight aliasing on near objects, light texture blur; the distant backdrop stays sharp",
+    "lens": "wide game FOV around 60–75°, no depth-of-field blur, no bokeh",
+    "composition": "when editing a base image, keep its exact camera angle and framing"
+  },
+  "series_bible": {
+    "hero": "one European man of about 25, slim, a long oval face, a defined jaw, even fair skin, brown eyes, straight dark eyebrows, clean-shaven, short very dark brown almost black hair with a fringe of chunky strands; home outfit: plain mid-grey long-sleeve top with a round neck and ribbed cuffs, dark navy pajama pants, grey wool socks with a white band; outdoor outfit: dark charcoal knit beanie with a dark teal band, orange ski goggles with black frame and plain black strap, loose boxy brick-red ski jacket with two light grey chevron stripes on the back from the top of each shoulder toward the shoulder blades, dark collar, black zipper, baggy charcoal-black ski pants, dark grey ski boots with light buckles, plain black gloves, thin flat dark-grey backpack with two shoulder straps and one dark-grey chest strap, nothing around the waist. Always exactly as on the character sheet.",
+    "skis_and_poles": "one pair of skis, 170 cm: red top sheet, black pointed tips and black tails, light grey edges, grey bindings, the same white graphic as on the prop sheet; two thin straight black poles, 125 cm, black grips, wrist straps, small round baskets",
+    "thermos": "one bright red steel thermos, 30 cm, straight-sided, flat-topped red cup-lid, small side handle; the cup-lid is used as the cup",
+    "food": "a sandwich in aluminium foil and a plain chocolate bar in a plain brown wrapper",
+    "car": "one old boxy off-white 1990s four-door SUV, round headlights with orange turn signals, black horizontal-slat grille, black bumpers and side trim, black roof rack with a ski carrier; ski tips toward the front of the car",
+    "house": "a small alpine log chalet: walls of thick round natural-brown weathered pine logs, a plank ceiling with dark beams, plank floor with a wool rug, a small black cast-iron wood stove, small square double wooden windows with a cross-shaped frame, frost on the glass edges, snow on the outside window sill. It is ONE room seen from different sides, always built the same way: the same round natural-brown logs, the same plank floor, the same wood of the furniture, the same warm morning light from the one window. Layout of the bedroom: the bed stands with its headboard against the window wall, the window above and to the side of the headboard; on the wall to the left of the bed: the skis, two mountain pictures and the desk with the TV; on the wall opposite the bed: the black wood stove with its pipe, the boots drying near it, the gloves on a string above it, a firewood basket, hooks with the red jacket and the beanie, a small shelf with a kerosene lamp and a tin mug; a worn red and grey rug in the middle of the floor. The entrance hall of the same chalet: the same logs, plank floor, plank ceiling with dark beams and warm morning light; a sturdy wooden table; a wooden wall rack with several old skis of other colors (blue, yellow, black, never red); the front door, half open to a snowy bright morning",
+    "landscape": "snowy alpine mountains with sharp white ridges, snow-covered fir forests, a valley with a small village; the same landscape all day",
+    "ski_area_map": "One small ski area, always the same (map: map/resort_map.svg). The road from the valley, where the hero's chalet is about ten minutes away, ends at a flat snowy parking lot at the foot of the slope. North of the parking a trampled path between fir trees leads to the lower station of chairlift 1; west of the lower station stands a log cafe hut with a smoking chimney; east of it a small wooden ticket and rental hut; no signs with text anywhere. Chairlift 1 goes up the first slope to a middle station on a wide snowy shoulder of the mountain, with a small log hut. From the middle station chairlift 2 goes further up at an angle to the left, to the upper station just below the high rocky ridge. The main groomed piste winds down from the upper station in wide curves to the east, past the middle station and down to the lower station, with orange marker poles along its edges and a snow cornice near its top; a second narrow piste comes down through the forest on the far east. West of the lifts, below the ridge: a wide bowl of untouched powder snow. Rocky outcrops, forest glades, the forest thinning out higher up. Fir forest along both outer edges. Beyond the ridge to the north: a valley with fir forest, a clearing and peaks. The morning sun comes from the east, at midday from the south, the sunset is in the west."
+  },
+  "negative_prompt": "photorealistic, real photo, modern graphics, Unreal Engine 5, high-poly models, detailed skin pores, realistic hair strands, sharp 4K textures, ray tracing, global illumination, heavy depth of field, bokeh, fog or haze on the distant mountains, film grain, anime, cartoon, Pixar style, pixel art, digital painting, illustration, picture postcard, fluffy snow on every branch, frost arches on the glass, black outlines, comic, flat-shaded faceted triangles, blocky mannequin hands, fingernails, tanned skin, blush, stubble, distorted anatomy, extra fingers, extra limbs, extra skis, extra poles, captions, subtitles, watermark, UI elements, HUD, minimap",
+  "consistency_rules": [
+    "The rendering always matches the base frame and the style frames from the original video: same texture resolution, painted textures, wear and lighting look.",
+    "Characters always look exactly like on the character sheets (face, hair, skin, clothes, hands).",
+    "Use only one lighting preset per image.",
+    "Same palette and grading across the whole series.",
+    "Always vertical 9:16, always a game-screenshot look, no HUD, no captions, no readable text except the graphic on the skis.",
+    "Hero, props, car and house always exactly as described below and as on the attached sheets; count every object.",
+    "Outdoors the sun is on the right and shadows fall to the left, unless the scene says otherwise."
+  ]
+}

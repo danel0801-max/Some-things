@@ -1,0 +1,15 @@
+# Plan 7, Kling 4.0 Flash, Keyframes, 720p, 5 s, no sound. First frame: keyframes_graded/07_ps2.png (= kling/07/1_first_frame.png). No end frame. In the edit ~1.5 s.
+
+The video starts EXACTLY from the first frame. One single continuous shot from start to end, no cuts, no change of camera angle, no zoom, no change of colors or light. Static camera, it does not move. Real-time speed, quick practised movements, not slow motion.
+OBJECT RULES: exactly one man sitting on the edge of the open car boot; exactly two ski boots on his feet; exactly two red skis and two black poles standing upright in the snow on the right; they never move, bend, duplicate or change size. The car and the open tailgate do not move. Nobody else appears.
+Every movement:
+- 0 to 0.6 s: his right boot rests raised on the rear bumper; his left gloved hand holds the boot at the top, his right gloved fingers take hold of the lever of the top buckle.
+- 0.6 to 1.2 s: he flips the top buckle lever down firmly; it snaps shut and the boot cuff tightens around his leg.
+- 1.2 to 1.9 s: his right hand moves down to the next buckle and presses its lever shut the same way.
+- 1.9 to 2.8 s: he lifts the buckled boot off the bumper and puts it down on the snow next to his other boot; he stamps it once, a little snow puffs up around the sole.
+- 2.8 to 4.0 s: he puts both hands on his knees and sits up straight.
+- 4.0 to 5.0 s: he looks up and to the left towards the slope with the chairlift, ready to go.
+His face, beanie with the orange goggles on it, brick-red jacket, backpack straps and black pants stay exactly the same, no morphing; the gloves keep five fingers; fabric folds naturally when he bends.
+In the background the chairs of the chairlift move slowly along the cable; everything else stays completely still: the cafe, the trees, the mountains, the footprints and tyre tracks in the snow.
+The bright white daylight, the blue sky and the colors stay the same.
+Keep the exact look, colors and softness of the first frame.

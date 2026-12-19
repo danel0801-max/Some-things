@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ornament-3d-preview",
+      "runtimeExecutable": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+      "runtimeArgs": ["-m", "http.server", "8765", "--directory", "models/padel-racket-ornament/preview3d"],
+      "port": 8765
+    }
+  ]
+}

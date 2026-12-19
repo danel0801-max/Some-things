@@ -1,0 +1,14 @@
+# Plan 2, Higgsfield Happy Wan, mode Frames, 720p, 5 s. Start frame: keyframes_graded/02_ps2.png. No end frame.
+
+One single continuous shot from start to end, no cuts, no change of camera angle, no zoom, no change of colors or light. Static camera low at the floor under the bed, it does not move at all. Real-time speed, NOT slow motion: the man walks briskly across the room at a normal morning pace, one step about every 0.6 seconds, his upper body out of frame.
+Every movement:
+- 0 to 0.4 s: his weight is on the front foot on the right, flat on the rug. The back foot on the left already has its heel up: its toes push off quickly and leave the rug; the wool sock stretches over the toes.
+- 0.4 to 1.0 s: the back foot swings forward low above the rug, passes close beside the standing foot, the dark pajama leg bends at the knee and its hem swings; the foot lands ahead on the right, heel first, and rolls flat.
+- 1.0 to 1.6 s: the weight moves onto that foot; the other foot lifts its heel, pushes off and swings forward the same way, landing further right.
+- 1.6 to 2.4 s: one more quick step like this; his legs reach the right edge of the frame.
+- 2.4 to 3.0 s: his legs walk out of the frame on the right.
+- 3.0 to 5.0 s: the empty room stays; only the fire in the stove keeps flickering.
+The soft shadows of his feet on the rug move with the feet. Exactly two feet, one left and one right, each keeps its shape, size and grey sock with the white cuff; they never merge or multiply. The pajama fabric folds naturally at the knees and ankles.
+The fire flickers softly behind the glass door of the iron stove and its warm glow flickers a little on the floor; the small flame of the oil lamp on the shelf flickers very slightly. The bright stripes of window light on the floor stay fixed in place.
+Everything else stays completely still: the stove and its pipe, the boots, the gloves on the line, the jacket and the hat on the hooks, the basket and the firewood, the poker, the rug, the shelf with the lamp and the mug, the bed board above.
+Keep the exact look, colors and softness of the first frame.

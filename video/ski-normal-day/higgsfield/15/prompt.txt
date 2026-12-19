@@ -1,0 +1,12 @@
+# Plan 15, Higgsfield Happy Wan, mode Frames, 720p, 5 s. Start frame: keyframes_graded/15_ps2.png. No end frame. In the edit ~2.9 s.
+
+The video starts exactly from the first frame. One single continuous shot from start to end, no cuts, no change of angle, no zoom. Static camera, it does not move. Natural real-time speed, not slow motion. Warm sunset light.
+PEOPLE RULES: exactly two people: our hero on the left (brick-red jacket, dark beanie with teal band and orange goggles on it, fair skin, dark hair) and the young woman on the right (mint green jacket, light grey beanie with goggles on it, long brown hair). Each keeps his or her own face, hair and clothes for the whole shot, no morphing; their mouths and teeth move naturally when they talk and laugh; hands keep five fingers. Nobody else appears.
+OBJECT RULES: exactly one snowball in his right hand; exactly one pair of red skis, held together upright in his left hand; they keep their shape and size.
+Every movement:
+- 0 to 1.0 s: he says something to her with a smile, his mouth moving; she listens and starts to laugh.
+- 1.0 to 2.0 s: he tosses the snowball up a little with his right hand and catches it again, grinning at her; she laughs, her shoulders shaking, her long hair moving slightly.
+- 2.0 to 3.0 s: she answers something, laughing, with a small gesture of her gloved hand; he laughs with her.
+- 3.0 to 5.0 s: they keep talking and smiling at each other; he tosses the snowball once more, a little lower.
+The whole time: the low sun stays in the same place just above the ridge, its warm light glows on the snow and on their faces; a light breeze moves the tips of the fir branches above slightly; the pink sky and the mountains stay still.
+Keep the exact look, colors and softness of the first frame.

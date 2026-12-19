@@ -1,0 +1,8 @@
+# Select-fix on mj/plans/06/pass1_v4.webp (user 2026-12-14: only the huts and the tyre track; the rest stays).
+# Select 4 areas (see mj/plans/06/select_areas.png), plain text, no --params, no Add:
+#  1) the band of tyre tracks to the right of the car's front bumper;
+#  2) the log cafe hut on the left with its chimney smoke;
+#  3) the small wooden ticket hut next to the lower station;
+#  4) the small hut up on the mountain next to the top of the lower chairlift.
+
+Redraw only the selected areas and keep everything else unchanged. To the right of the car's front bumper: smooth trampled snow of the parking lot. The cafe, the ticket hut and the small hut on the mountain are simple video game models from an early 2000s console game: plain boxy shapes, simple pitched roofs, flat low-resolution painted wood textures with a few painted lines for the logs and planks, small dark windows, the snow on each roof one smooth white shape with a soft edge, very few small details; the cafe keeps its chimney with a thin plume of smoke. The same painted game rendering and the same white daylight as the rest of the image.

@@ -1,0 +1,13 @@
+# Plan 14, Higgsfield Happy Wan, mode Frames, 720p, 5 s. Start frame: keyframes_graded/14_ps2.png. No end frame. In the edit ~2.6 s.
+
+The video starts exactly from the first frame. One single continuous shot from start to end, no cuts, no zoom, no change of colors or light. Low camera looking up; it turns smoothly to the left to keep the skier in the frame as he flies. Real-time speed, NOT slow motion: a real jump with real gravity.
+OBJECT RULES: exactly one skier (brick-red jacket, grey beanie, orange goggles over his eyes, backpack tight on his back, black pants), exactly two red skis that stay parallel, close together and keep their full length, exactly two black poles. A clean straight jump: NO flip, NO spin, NO twist. No morphing.
+Every movement:
+- 0 to 0.7 s: having just left the edge of the snow cornice on the right, he flies up and to the left; the powder snow thrown up from the cornice edge behind his ski tails keeps flying up and spreads in the air.
+- 0.7 to 1.5 s: the highest point of the jump: he floats against the deep blue sky, knees pulled up, arms spread out with the poles, skis level with the tips slightly up; a little snow falls off his skis.
+- 1.5 to 2.4 s: he comes down along a smooth arc to the lower left, stretching his legs towards the snowy slope below; the camera follows him down.
+- 2.4 to 3.0 s: he lands on the steep snowy slope with both skis at the same time, knees bending deeply to absorb it, a burst of powder snow flies up around his skis.
+- 3.0 to 5.0 s: he rides away down the slope to the left, standing up again, the powder settling behind him.
+The cornice and the slopes do not move except where his skis touch the snow.
+The deep blue sky, the white daylight and the colors stay the same.
+Keep the exact look, colors and softness of the first frame.

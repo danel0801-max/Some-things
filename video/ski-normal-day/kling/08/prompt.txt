@@ -1,0 +1,13 @@
+# Plan 8, Kling 4.0 Flash, Keyframes, 720p, 5 s, no sound. First frame: keyframes_graded/08_ps2.png (= kling/08/1_first_frame.png). No end frame. In the edit ~1.7 s. No snow bursts (user rule).
+
+The video starts EXACTLY from the first frame, with the same framing. One single continuous shot from start to end, no cuts, no zoom, no change of colors or light. The camera follows behind the man at the same low height and the same distance, moving forward along the path with him, so he stays in the middle of the frame at the same size. Real-time walking speed, a normal steady pace in heavy ski boots, one step about every 0.7 seconds, not slow motion.
+OBJECT RULES: exactly one man; exactly two red skis held together on his right shoulder; exactly two black poles in his left hand. The skis stay on his shoulder in the same position and never change length, shape or number. No snow bursts, no flying snow, no snow dust anywhere.
+Every movement:
+- 0 to 0.7 s: his left boot lifts from the trodden snow and steps forward, the knee bends, the wide black pants fold at the knee; his weight shifts onto it.
+- 0.7 to 1.4 s: his right boot lifts and steps forward the same way.
+- 1.4 to 5.0 s: he keeps walking in the same steady rhythm, left, right, left, right, along the path towards the chairlift.
+With each step: his body rocks slightly from side to side; the skis on his shoulder sway gently up and down with his steps, his right gloved hand holding them steady in front of the shoulder; the poles in his left hand swing a little forward and back, their tips just above the snow; his backpack moves with his back. His boots leave footprints that stay in the snow.
+In the background: the chairs of the chairlift move slowly along the cable, the tiny skiers on the piste on the right glide down, the smoke from the cafe chimney rises slowly. The snow banks with rocks on both sides slide slowly past as he walks forward; the cafe, the lift stations and the mountains slowly come a little closer.
+His beanie, brick-red jacket with the grey chevrons, backpack and pants stay exactly the same, no morphing.
+The white daylight and the colors stay the same.
+Keep the exact look, colors and softness of the first frame.

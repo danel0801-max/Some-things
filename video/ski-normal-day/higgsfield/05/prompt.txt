@@ -1,0 +1,14 @@
+# Plan 5, Higgsfield Happy Wan, mode Frames, 720p, 5 s. Start frame: keyframes_graded/05_ps2.png. No end frame. The music boost starts with this shot.
+
+One single continuous shot from start to end, no cuts, no change of colors or light. A tracking camera travels alongside the car at exactly the same speed, slightly behind and above its left rear corner, so the car stays in the same place and size in the frame the whole time while the world moves past. Real-time speed, NOT slow motion: the car drives briskly along the snowy forest road at about 40 km/h.
+Every movement, continuous for the whole 5 seconds:
+- The road surface, the brown wheel ruts and the tyre tracks stream quickly towards the bottom of the frame and away behind the car; the snow at the near roadside moves past fastest.
+- The fir trees, the utility poles and the snowy banks on both sides slide backwards past the car: the near ones fast, the far forest slowly; the distant mountains barely move.
+- The road curves gently to the right ahead; the car follows the curve, turning very slightly to the right, and the camera turns with it.
+- Both visible wheels roll forward at the speed of the car, their tread blurred; behind the rear wheel a fine spray of powder snow flies backwards and up and settles.
+- The car body bounces softly on its suspension over small bumps in the snow; the roof rack and the two red skis stay locked to the roof and move only together with the car.
+- Inside, the driver in the brick-red jacket and dark beanie with orange goggles on it holds the steering wheel with both hands and turns it slightly to the right with the curve; his head stays facing the road.
+- The car's soft shadow on the snow moves together with the car.
+Exactly one car with exactly two red skis on the roof; the car keeps its off-white color, shape and size; the driver keeps his face and clothes, no morphing. Nothing else drives on the road.
+The bright white daylight, the blue sky and the colors stay the same.
+Keep the exact look, colors and softness of the first frame.
